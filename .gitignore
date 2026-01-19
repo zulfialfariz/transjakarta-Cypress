@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Env file
+.env
+
+# Cypress output
+cypress/videos/
+cypress/screenshots/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# MacOS files
+.DS_Store
+
+# Optional: Build folders (kalau ada)
+dist/
+build/
+
+# Optional: IDE/editor files
+.vscode/
+.idea/
+*.iml
